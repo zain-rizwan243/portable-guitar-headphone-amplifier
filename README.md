@@ -35,8 +35,8 @@ through headphones. It uses a PAM8403 Class D amplifier module, runs from an
 
 ## Screenshots
 <p align="center">
-<img width="39%" alt="image0" src="https://github.com/user-attachments/assets/d6f77d4c-e837-4cac-903b-a882a9d3ca3e" />
 <img width="30%" alt="image1" src="https://github.com/user-attachments/assets/1875af72-3a20-4b87-8106-ebce8221fa7b" />
+<img width="39%" alt="image0" src="https://github.com/user-attachments/assets/d6f77d4c-e837-4cac-903b-a882a9d3ca3e" />
 <img width="26%" alt="image2" src="https://github.com/user-attachments/assets/f0e78adf-cbe1-490f-8f58-ab977544bd6d" />
 </p>
 
