@@ -38,7 +38,11 @@ through headphones. It uses a PAM8403 Class D amplifier module, runs from an
 <img width="30%" alt="image1" src="https://github.com/user-attachments/assets/1875af72-3a20-4b87-8106-ebce8221fa7b" />
 <img width="39%" alt="image0" src="https://github.com/user-attachments/assets/d6f77d4c-e837-4cac-903b-a882a9d3ca3e" />
 <img width="26%" alt="image2" src="https://github.com/user-attachments/assets/f0e78adf-cbe1-490f-8f58-ab977544bd6d" />
+<img width="31.6%" alt="image1" src="https://github.com/user-attachments/assets/e1a94cc2-4d6c-419b-bad9-23906f2fb865" />
+<img width="31.6%" alt="image0" src="https://github.com/user-attachments/assets/984df631-3fc6-4691-b69b-93da9936f63d" />
+<img width="31.6%" alt="image2" src="https://github.com/user-attachments/assets/b70665b6-73ae-40d3-ae9c-e4d4b052d444" />
 </p>
+
 
 **Note:** The 3D files for the enclosure are not available.
 
