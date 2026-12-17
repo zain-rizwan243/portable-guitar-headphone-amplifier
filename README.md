@@ -32,6 +32,9 @@ through headphones. It uses a PAM8403 Class D amplifier module, runs from an
    converter raises it to a steady 5V for the amplifier.
 
 ## Circuit Diagram
+<p align="center">
+<img width="690" height="514" alt="image" src="https://github.com/user-attachments/assets/7841fd73-e52e-4533-a3d5-51f1995ab348" />
+</p>
 
 ## Screenshots
 <p align="center">
